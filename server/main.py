@@ -68,7 +68,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # Model configuration
-MODEL_NAME = os.getenv("OPENAI_MODEL", "google/gemini-3-flash-preview")
+MODEL_NAME = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 BASE_URL = os.getenv("OPENAI_API_BASE")
 TEMPERATURE = 0.1
 

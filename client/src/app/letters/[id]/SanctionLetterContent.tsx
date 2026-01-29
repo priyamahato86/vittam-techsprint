@@ -140,7 +140,7 @@ const SanctionLetterContent = ({
               <Image
                 width={800}
                 height={100}
-                src={"/vittam-logo.png"}
+                src={logo}
                 alt="Tata Capital Logo"
                 className="h-8 w-auto object-contain brightness-0 invert print-logo-invert"
               />

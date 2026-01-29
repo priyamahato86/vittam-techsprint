@@ -21,7 +21,7 @@ logger = logging.getLogger(__name__)
 load_dotenv()
 
 # Initialize vision-capable model for document verification
-VISION_MODEL_NAME = os.getenv("VISION_MODEL", "google/gemini-3-flash-preview")
+VISION_MODEL_NAME = os.getenv("VISION_MODEL", "gpt-4o")
 BASE_URL = os.getenv("OPENAI_API_BASE")
 TEMPERATURE = 0.2
 
